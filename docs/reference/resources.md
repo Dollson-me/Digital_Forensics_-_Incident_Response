@@ -1,0 +1,67 @@
+# Zasoby i odnośniki
+
+- <https://www.lansweeper.com/>
+- <https://pranx.com/hacker/>
+- <https://www.caine-live.net/page5/page5.html>
+- <https://deb.parrot.sh/direct/parrot/iso/caine/caine13.0.iso>
+- <https://www.sans.org/tools/sift-workstation/>
+- <https://nofluffjobs.com/>
+- <https://github.com/telekom-security/tpotce>
+- <https://ithardware.pl/aktualnosci/szyfrowanie_bitlockerem_zlamane_w_43_s_przy_uzyciu_sprzetu_za_niecale_10_usd-31493.html>
+- <https://caine.mirror.garr.it/caine/caine11.0.iso>
+- <https://cfitaly.net/caine/caine11.0.iso>
+- <http://ftp.halifax.rwth-aachen.de/caine/caine11.0.iso>
+- <https://www.theverge.com/2024/4/1/24117929/google-incognito-browsing-data-delete-class-action-settlement>
+- <https://sekurak.pl/alternate-data-streams-ads/>
+- <https://kapitanhack.pl/2020/07/31/nieskategoryzowane/nowe-sposoby-na-posrednie-uruchomienie-programow-w-windows/>
+- <https://www.autopsy.com/download/>
+- <https://www.sharepointdiary.com/2020/12/how-to-sign-powershell-script.html>
+- <https://niebezpiecznik.pl/post/jak-wykryc-fotomontaz/>
+- <https://mh-nexus.de/en/hxd/>
+- <https://toolstud.io/photo/filesize.php>
+- <https://github.com/static-linux/static-binaries-i386>
+- <https://lizard-labs.com/log_parser_lizard.aspx>
+- <https://en.wikipedia.org/wiki/List_of_file_signatures>
+- <https://www.nirsoft.net/utils/browsing_history_view.html>
+- <https://pagedout.institute/>
+- <https://twitter.com/vxunderground/status/1553448238694408192>
+- <https://tweetfeed.live/>
+- <https://www.cisa.gov/news-events/news/traffic-light-protocol-tlp-definitions-and-usage>
+- <https://www.youtube.com/watch?v=5IyGiEajltM>
+- <https://www.nextron-systems.com/thor/>
+- <https://github.com/Neo23x0/Loki>
+- <https://www.nextron-systems.com/thor-lite/>
+- <https://cybersecuritynews.com/rozena-backdoor-malware/>
+- <https://www.humblebundle.com/books/cybersecurity-pearson-books?hmb_source=&hmb_medium=product_tile&hmb_campaign=mosaic_section_1_layout_index_2_layout_type_threes_tile_index_3_c_cybersecuritypearson_bookbundle&_gl=1*o7fg61*_up*MQ..&gclid=Cj0KCQjwmMayBhDuARIsAM9HM8fhCZLLGtaXQujOTlXLTq0dt2a_WnqB3fG91-4quudx8Yj-r4GrZ7saAuJmEALw_wcB>
+- <https://cuckoo.cert.ee/>
+- <https://tria.ge/dashboard>
+- <https://www.hybrid-analysis.com/>
+- <https://yomi.yoroi.company/upload>
+- <https://any.run/>
+- <https://www.abuseipdb.com/>
+- <https://sitereview.bluecoat.com/>
+- <https://github.com/ytisf/theZoo>
+- <https://docs.zeek.org/en/master/install.html>
+- <https://github.com/zeek/zeek>
+- <https://learn.microsoft.com/pl-pl/security/privileged-access-workstations/privileged-access-access-model>
+- <https://allegro.pl/oferta/adapter-przejsciowka-pcie-x16-m-2-ssd-nvme-15160952860?utm_feed=aa34192d-eee2-4419-9a9a-de66b9dfae24&utm_source=google&utm_medium=cpc&utm_campaign=_elktrk_komputery_akcesoria_pla_pmax&ev_campaign_id=17966335850&gad_source=1&gclid=Cj0KCQjwu8uyBhC6ARIsAKwBGpS0K-f-g5W92z-n-Nut01G8OWW9rab7XY_eJ7ef7qrSmDXikJVgDpoaAsTZEALw_wcB>
+- <https://www.cgsecurity.org/>
+- <https://winpmem.velocidex.com/docs/usage/>
+- <https://aka.ms/pscore6>
+- <http://nmap.org>
+- <https://www.sleuthkit.org/autopsy/>
+- <https://powerforensics.readthedocs.io/en/latest/>
+- <https://github.com/volatilityfoundation/volatility/wiki/Command-Reference>
+- <https://www.hackingnote.com/en/linux/module/>
+- <http://www.geeks3d.com/forums/index.php/topic,5243.0.html>
+- <https://www.computerhope.com/jargon/l/loop-device.htm>
+- <https://www.ultimatewindowssecurity.com>
+- <https://hackernewsdog.com/how-to-use-resource-hacker-static-malware-analysis/>
+- <https://cuckoosandbox.org/>
+- <https://www.joesandbox.com/>
+- <https://www.varonis.com/blog/what-is-a-proxy-server/>
+- <https://wiki.wireshark.org/Statistics>
+
+Linki do paczek kursowych i plików udostępnionych prywatnie znajdują się w osobnym pliku poza repozytorium. Adresów nie testowano pod kątem dostępności.
+
+[Spis wiedzy](../index.md)

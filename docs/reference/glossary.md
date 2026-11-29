@@ -1,0 +1,46 @@
+# Glossary — słownik DFIR
+
+- **DFIR** — Digital Forensics & Incident Response; połączenie dochodzenia i odpowiedzi na incydent.
+- **OOV** — Order of Volatility, kolejność akwizycji według ulotności.
+- **CoC** — Chain of Custody, udokumentowana ciągłość dowodowa.
+- **Spoliation** — utrata, zniszczenie lub zmiana dowodu.
+- **IOC** — Indicator of Compromise, obserwowalny wskaźnik potencjalnego naruszenia.
+- **TTP** — Tactics, Techniques and Procedures.
+- **TIP** — Threat Intelligence Platform.
+- **TLP** — Traffic Light Protocol, zasady udostępniania.
+- **FIR** — Function, Information, Recovery: priorytetyzacja incydentów.
+- **RACI** — Responsible, Accountable, Consulted, Informed.
+- **CIA** — Confidentiality, Integrity, Availability.
+- **GRC** — Governance, Risk and Compliance.
+- **SOC** — Security Operations Center.
+- **CSIRT** — Computer Security Incident Response Team.
+- **SOAR** — Security Orchestration, Automation and Response.
+- **MEF** — Mission Essential Functions.
+- **DRP** — Disaster Recovery Plan.
+- **ISCP** — Information System Contingency Plan.
+- **EWF** — Expert Witness Format.
+- **MFT** — Master File Table NTFS.
+- **MACE** — Modified, Accessed, Created, Entry Modified.
+- **ADS** — Alternate Data Streams.
+- **MRU** — Most Recently Used.
+- **ASEP** — Auto-Start Extensibility Point.
+- **PE** — Portable Executable.
+- **IAT** — Import Address Table.
+- **DLL** — Dynamic-Link Library.
+- **KDBG** — struktury debugowania kernela Windows.
+- **PID/PPID** — identyfikator procesu i procesu rodzica.
+- **Inode** — struktura metadanych systemu plików Unix/Linux.
+- **Procfs** — pseudo filesystem wystawiający dane kernela.
+- **Carving** — odzysk danych z surowej zawartości.
+- **Baseline** — punkt odniesienia normalnego zachowania.
+- **APT** — Advanced Persistent Threat.
+- **PCAP** — format przechwyconego ruchu.
+- **NSM** — Network Security Monitoring.
+- **Teredo** — tunel IPv6 over UDP.
+- **C2** — Command and Control.
+- **Hollowing** — wstrzyknięcie kodu w obraz procesu.
+- **Packing** — kompresja/transformacja executable.
+- **EXIF** — metadane plików graficznych.
+- **VSS** — Volume Shadow Copy Service.
+
+[Spis wiedzy](../index.md)
