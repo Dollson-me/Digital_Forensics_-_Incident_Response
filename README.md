@@ -1,6 +1,6 @@
 # DFIR & Threat Hunting — Knowledge Base
 
-Samodzielna baza wiedzy technicznej do nauki Digital Forensics, Incident Response, Threat Hunting i malware analysis.
+Baza wiedzy technicznej do nauki Digital Forensics, Incident Response, Threat Hunting i malware analysis.
 
 [Learning Path](LEARNING-PATH.md) · [Spis wiedzy](docs/index.md) · [Laboratoria](docs/labs/index.md) · [Final Project](docs/projects/final-project.md)
 
