@@ -31,7 +31,7 @@ Baza wiedzy technicznej do Digital Forensics, Incident Response, Threat Hunting 
 - [DFIR-02-L3 — Incident Response Plan](dfir-02-l3.md)
 - [DFIR-02-L4 — FLARE Installation](dfir-02-l4.md)
 
-### 03 Ir Implementation
+### 3. Ir Implementation
 
 - [Triage, scoping, containment i eradication](docs/03-ir-implementation/triage-containment.md)
 - [Chain of Custody i dokumentacja dowodów](docs/03-ir-implementation/chain-of-custody.md)
@@ -40,7 +40,7 @@ Baza wiedzy technicznej do Digital Forensics, Incident Response, Threat Hunting 
 - [DFIR-03-L1 — Identification and Scoping](dfir-03-l1.md)
 - [DFIR-03-L2 — Containing an Attack](dfir-03-l2.md)
 
-### 04 Data Acquisition
+### 4. Data Acquisition
 
 - [Pozyskiwanie dysków, formaty i integralność](docs/04-data-acquisition/disk-imaging.md)
 - [Pozyskiwanie pamięci RAM i maszyn wirtualnych](docs/04-data-acquisition/memory-capture.md)
@@ -51,7 +51,7 @@ Baza wiedzy technicznej do Digital Forensics, Incident Response, Threat Hunting 
 - [DFIR-04-L3 — Memory Capture](dfir-04-l3.md)
 - [DFIR-04-L4 — Built-in Memory Capture](dfir-04-l4.md)
 
-### 05 Windows Live
+### 5. Windows Live
 
 - [Windows Live — USB, DNS i przeglądarki](docs/05-windows-live/usb-browser-dns.md)
 - [Procesy, Prefetch, MRU, Shimcache i Jump Lists](docs/05-windows-live/process-registry-prefetch.md)
@@ -62,7 +62,7 @@ Baza wiedzy technicznej do Digital Forensics, Incident Response, Threat Hunting 
 - [DFIR-05-L3 — Prefetch Investigation](dfir-05-l3.md)
 - [DFIR-05-L4 — VM Investigation](dfir-05-l4.md)
 
-### 06 Windows Dead
+### 6. Windows Dead
 
 - [Windows Dead — MBR, GPT, NTFS, MFT i PowerForensics](docs/06-windows-dead/ntfs-mft.md)
 - [ADS, MFT extraction, file carving i magic numbers](docs/06-windows-dead/ads-carving.md)
@@ -72,7 +72,7 @@ Baza wiedzy technicznej do Digital Forensics, Incident Response, Threat Hunting 
 - [DFIR-06-L2 — Alternate Data Stream (ADS) Forensics](dfir-06-l2.md)
 - [DFIR-06-L3 — Image Carving](dfir-06-l3.md)
   
-### 07 Memory Analysis
+### 7. Memory Analysis
 
 - [Memory forensics — Volatility, procesy, sieć, injection i dump](docs/07-memory-analysis/volatility.md)
 
@@ -81,7 +81,7 @@ Baza wiedzy technicznej do Digital Forensics, Incident Response, Threat Hunting 
 - [DFIR-07-L2 — Stuxnet](dfir-07-l2.md)
 - [DFIR-07-L3 — Zeus](dfir-07-l3.md)
   
-### 08 Linux Forensics
+### 8. Linux Forensics
 
 - [Linux Live Forensics — statyczne binaria, netcat i akwizycja](docs/08-linux-forensics/live-acquisition.md)
 - [Linux FS — ext4, inodes, journal i TSK](docs/08-linux-forensics/filesystem.md)
@@ -92,7 +92,7 @@ Baza wiedzy technicznej do Digital Forensics, Incident Response, Threat Hunting 
 - [DFIR-08-L2 — Server Investigation](dfir-08-l2.md)
 - [DFIR-08-L3 — Process Investigation](dfir-08-l3.md)
 
-### 09 Log Analysis
+### 9. Log Analysis
 
 - [Log Analysis — Windows, Linux i timeline](docs/09-log-analysis/windows-linux-logs.md)
 
@@ -101,14 +101,14 @@ Baza wiedzy technicznej do Digital Forensics, Incident Response, Threat Hunting 
 - [DFIR-09-L2 — Event Viewer Tools](dfir-09-l2.md)
 - [DFIR-09-L3 — Manipulate Log Files](dfir-09-l3.md)
 
-### 10 Dfir Simulation
+### 10. Dfir Simulation
 
 - [DFIR Simulation — Capture the Flag](docs/10-dfir-simulation/investigation-ctf.md)
 
 #### Lab
 - [DFIR-10-L1 — CTF: DFIR Investigation](dfir-10-l1.md)
 
-### 11 Threat Hunting
+### 11. Threat Hunting
 
 - [Threat Hunting, Threat Intelligence, IOC, TIP i TLP](docs/11-threat-hunting/threat-intelligence.md)
 - [Malware forensics, persistence hunting i process hollowing](docs/11-threat-hunting/malware-forensics.md)
@@ -118,7 +118,7 @@ Baza wiedzy technicznej do Digital Forensics, Incident Response, Threat Hunting 
 - [DFIR-11-L2 — Exploit Hunting](dfir-11-l2.md)
 - [DFIR-11-L3 — Persistence Hunting](dfir-11-l3.md)
 
-### 12 Static Malware
+### 12. Static Malware
 
 - [Static Malware Analysis — typy malware, hash i narzędzia](docs/12-static-malware/static-analysis.md)
 - [Portable Executable (PE), DLL, importy i zasoby](docs/12-static-malware/pe-dll.md)
@@ -129,7 +129,7 @@ Baza wiedzy technicznej do Digital Forensics, Incident Response, Threat Hunting 
 - [DFIR-12-L3 — Static Malware Investigation](dfir-12-l3.md)
 - [DFIR-12-L4 — Malware DLL Function Investigation](dfir-12-l4.md)
 
-### 13 Dynamic Malware
+### 13. Dynamic Malware
 
 - [Dynamic Malware Analysis — izolacja, Cuckoo, FLARE VM](docs/13-dynamic-malware/sandbox.md)
 - [System Monitoring — Autoruns, Process Explorer, Procmon, Regshot](docs/13-dynamic-malware/monitoring.md)
@@ -139,7 +139,7 @@ Baza wiedzy technicznej do Digital Forensics, Incident Response, Threat Hunting 
 - [DFIR-13-L2 — Malware Investigation](dfir-13-l2.md)
 - [DFIR-13-L3 — Network Investigation](dfir-13-l3.md)
 
-### 14 Network Forensics
+### 14. Network Forensics
 
 - [Network Forensics — tcpdump, Wireshark, proxy i metodologia](docs/14-network-forensics/pcap-proxy.md)
 - [Zeek Network Security Monitor — instalacja, logi i DNS tunneling](docs/14-network-forensics/zeek.md)
@@ -149,7 +149,7 @@ Baza wiedzy technicznej do Digital Forensics, Incident Response, Threat Hunting 
 - [DFIR-14-L2 — DNS Tunnel Investigation](dfir-14-l2.md)
 - [DFIR-14-L3 — Malware Investigation](dfir-14-l3.md)
 
-### 15 Malware Defense
+### 15. Malware Defense
 
 - [APT, persistence, anti-forensics i reverse engineering](docs/15-malware-defense/apt-anti-forensics.md)
 
@@ -161,7 +161,7 @@ Baza wiedzy technicznej do Digital Forensics, Incident Response, Threat Hunting 
 
 ## Final Project
 
-- [Investigation Project]docs/projects/final-project.md)
+[Investigation Project]docs/projects/final-project.md)
 
 
 ## References
