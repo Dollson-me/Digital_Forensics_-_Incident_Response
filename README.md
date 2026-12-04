@@ -82,7 +82,6 @@ Wiedza techniczna do Digital Forensics, Incident Response, Threat Hunting i malw
 - [DFIR-09-L1 — Event Viewer Investigation](dfir-09-l1.md)
 - [DFIR-09-L2 — Event Viewer Tools](dfir-09-l2.md)
 - [DFIR-09-L3 — Manipulate Log Files](dfir-09-l3.md)
----
 - [DFIR-10-L1 — CTF: DFIR Investigation](dfir-10-l1.md)
 - [DFIR-11-L1 — IOC Research](dfir-11-l1.md)
 - [DFIR-11-L2 — Exploit Hunting](dfir-11-l2.md)
@@ -97,7 +96,6 @@ Wiedza techniczna do Digital Forensics, Incident Response, Threat Hunting i malw
 - [DFIR-14-L1 — Proxy Investigation](dfir-14-l1.md)
 - [DFIR-14-L2 — DNS Tunnel Investigation](dfir-14-l2.md)
 - [DFIR-14-L3 — Malware Investigation](dfir-14-l3.md)
----
 - [DFIR-15-L1 — APT Investigation](dfir-15-l1.md)
 - [DFIR-15-L2 — Advanced APT Investigation](dfir-15-l2.md)
 
