@@ -29,8 +29,7 @@ Wiedza techniczna do Digital Forensics, Incident Response, Threat Hunting i malw
 
 ## Final Project
 
-[Investigation Project](docs/projects/final-project.md)
-
+[Investigation Project](docs/projects)
 
 ## References
 
