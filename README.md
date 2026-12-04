@@ -26,6 +26,22 @@ Wiedza techniczna do Digital Forensics, Incident Response, Threat Hunting i malw
 |14. Network Forensics | [Network Forensics — tcpdump, Wireshark, proxy i metodologia](docs/14-network-forensics/pcap-proxy.md), [Zeek Network Security Monitor — instalacja, logi i DNS tunneling](docs/14-network-forensics/zeek.md) |
 |15. Malware Defense | [APT, persistence, anti-forensics i reverse engineering](docs/15-malware-defense/apt-anti-forensics.md) |
 
+
+## Final Project
+
+[Investigation Project](docs/projects/final-project.md)
+
+
+## References
+
+- [Command Reference](docs/reference/commands.md)
+- [Original Commands](docs/reference/original-commands.md)
+- [Glossary](docs/reference/glossary.md)
+- [Protocols & Ports](docs/reference/protocols-ports.md)
+- [Tools & Software](docs/reference/tools.md)
+- [Resources](docs/reference/resources.md)
+
+
 ## [Laboratories](docs/labs/index.md)
 
 - [DFIR-01-L1 — Detecting Startup Programs](dfir-01-l1.md)
@@ -85,20 +101,6 @@ Wiedza techniczna do Digital Forensics, Incident Response, Threat Hunting i malw
 - [DFIR-15-L1 — APT Investigation](dfir-15-l1.md)
 - [DFIR-15-L2 — Advanced APT Investigation](dfir-15-l2.md)
 
-
-## Final Project
-
-[Investigation Project](docs/projects/final-project.md)
-
-
-## References
-
-- [Command Reference](docs/reference/commands.md)
-- [Original Commands](docs/reference/original-commands.md)
-- [Glossary](docs/reference/glossary.md)
-- [Protocols & Ports](docs/reference/protocols-ports.md)
-- [Tools & Software](docs/reference/tools.md)
-- [Resources](docs/reference/resources.md)
 
 
 ## Tools & Software
