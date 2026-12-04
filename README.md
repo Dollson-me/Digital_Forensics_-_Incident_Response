@@ -9,7 +9,7 @@ Wiedza techniczna do Digital Forensics, Incident Response, Threat Hunting i malw
 ## Knowledge Base 
 
 
-|--|--|
+|---|---|
 |1. [Introduction](docs/01-introduction) |
 - [Digital Forensics, Incident Response i Threat Hunting](docs/01-introduction/dfir-process.md)
 - [Narzędzia i środowiska forensic](docs/01-introduction/toolsets-environments.md)|
