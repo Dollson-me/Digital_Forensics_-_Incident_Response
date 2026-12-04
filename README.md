@@ -13,10 +13,12 @@ Baza wiedzy technicznej do Digital Forensics, Incident Response, Threat Hunting 
 - [Digital Forensics, Incident Response i Threat Hunting](docs/01-introduction/dfir-process.md)
 - [Narzędzia i środowiska forensic](docs/01-introduction/toolsets-environments.md)
 
+```bash
 - [DFIR-01-L1 — Detecting Startup Programs](dfir-01-l1.md)
 - [DFIR-01-L2 — Data Leak Investigation](dfir-01-l2.md)
 - [DFIR-01-L3 — DFIR Incidents Overview](dfir-01-l3.md)
 - [DFIR-01-L4 — DFIR Methodology Quiz](dfir-01-l4.md)
+```
 
 ### 02 Ir Preparation
 
