@@ -10,40 +10,21 @@ Wiedza techniczna do Digital Forensics, Incident Response, Threat Hunting i malw
 
 | Area | Topics |
 | --- | --- |
-|1. [Introduction](docs/01-introduction) | [Digital Forensics, Incident Response i Threat Hunting](docs/01-introduction/dfir-process.md), [Narzędzia i środowiska forensic](docs/01-introduction/toolsets-environments.md) |
+|1. Introduction  [Digital Forensics, Incident Response i Threat Hunting](docs/01-introduction/dfir-process.md), [Narzędzia i środowiska forensic](docs/01-introduction/toolsets-environments.md) |
 |2. Ir Preparation |[Assets, CIA, SOC i zarządzanie ryzykiem](docs/02-ir-preparation/assets-soc-cia.md), [Incident Response Plan, DRP, GRC i jump kit](docs/02-ir-preparation/plans-grc.md)|
 |3. Ir Implementation |[Triage, scoping, containment i eradication](docs/03-ir-implementation/triage-containment.md), [Chain of Custody i dokumentacja dowodów](docs/03-ir-implementation/chain-of-custody.md) |
-|4. Data Acquisition|[Pozyskiwanie dysków, formaty i integralność](docs/04-data-acquisition/disk-imaging.md), [Pozyskiwanie pamięci RAM i maszyn wirtualnych](docs/04-data-acquisition/memory-capture.md) |
-5. Windows Live
-- [Windows Live — USB, DNS i przeglądarki](docs/05-windows-live/usb-browser-dns.md)
-- [Procesy, Prefetch, MRU, Shimcache i Jump Lists](docs/05-windows-live/process-registry-prefetch.md)
-6. Windows Dead
-- [Windows Dead — MBR, GPT, NTFS, MFT i PowerForensics](docs/06-windows-dead/ntfs-mft.md)
-- [ADS, MFT extraction, file carving i magic numbers](docs/06-windows-dead/ads-carving.md)
-7. Memory Analysis
-- [Memory forensics — Volatility, procesy, sieć, injection i dump](docs/07-memory-analysis/volatility.md)
-8. Linux Forensics
-- [Linux Live Forensics — statyczne binaria, netcat i akwizycja](docs/08-linux-forensics/live-acquisition.md)
-- [Linux FS — ext4, inodes, journal i TSK](docs/08-linux-forensics/filesystem.md)
-- [Linux RAM, swap i /proc](docs/08-linux-forensics/memory-process.md)
-9. Log Analysis
-- [Log Analysis — Windows, Linux i timeline](docs/09-log-analysis/windows-linux-logs.md)
-10. Dfir Simulation
-- [DFIR Simulation — Capture the Flag](docs/10-dfir-simulation/investigation-ctf.md)
-11. Threat Hunting
-- [Threat Hunting, Threat Intelligence, IOC, TIP i TLP](docs/11-threat-hunting/threat-intelligence.md)
-- [Malware forensics, persistence hunting i process hollowing](docs/11-threat-hunting/malware-forensics.md)
-12. Static Malware
-- [Static Malware Analysis — typy malware, hash i narzędzia](docs/12-static-malware/static-analysis.md)
-- [Portable Executable (PE), DLL, importy i zasoby](docs/12-static-malware/pe-dll.md)
-13. Dynamic Malware
-- [Dynamic Malware Analysis — izolacja, Cuckoo, FLARE VM](docs/13-dynamic-malware/sandbox.md)
-- [System Monitoring — Autoruns, Process Explorer, Procmon, Regshot](docs/13-dynamic-malware/monitoring.md)
-14. Network Forensics
-- [Network Forensics — tcpdump, Wireshark, proxy i metodologia](docs/14-network-forensics/pcap-proxy.md)
-- [Zeek Network Security Monitor — instalacja, logi i DNS tunneling](docs/14-network-forensics/zeek.md)
-15. Malware Defense
-- [APT, persistence, anti-forensics i reverse engineering](docs/15-malware-defense/apt-anti-forensics.md)
+|4. Data Acquisition | [Pozyskiwanie dysków, formaty i integralność](docs/04-data-acquisition/disk-imaging.md), [Pozyskiwanie pamięci RAM i maszyn wirtualnych](docs/04-data-acquisition/memory-capture.md) |
+|5. Windows Live | [Windows Live — USB, DNS i przeglądarki](docs/05-windows-live/usb-browser-dns.md), [Procesy, Prefetch, MRU, Shimcache i Jump Lists](docs/05-windows-live/process-registry-prefetch.md) |
+|6. Windows Dead | [Windows Dead — MBR, GPT, NTFS, MFT i PowerForensics](docs/06-windows-dead/ntfs-mft.md), [ADS, MFT extraction, file carving i magic numbers](docs/06-windows-dead/ads-carving.md) |
+|7. Memory Analysis| [Memory forensics — Volatility, procesy, sieć, injection i dump](docs/07-memory-analysis/volatility.md) |
+|8. Linux Forensics|[Linux Live Forensics — statyczne binaria, netcat i akwizycja](docs/08-linux-forensics/live-acquisition.md), [Linux FS — ext4, inodes, journal i TSK](docs/08-linux-forensics/filesystem.md), [Linux RAM, swap i /proc](docs/08-linux-forensics/memory-process.md) |
+|9. Log Analysis|[Log Analysis — Windows, Linux i timeline](docs/09-log-analysis/windows-linux-logs.md) |
+|10. Dfir Simulation | [DFIR Simulation — Capture the Flag](docs/10-dfir-simulation/investigation-ctf.md) |
+|11. Threat Hunting | [Threat Hunting, Threat Intelligence, IOC, TIP i TLP](docs/11-threat-hunting/threat-intelligence.md), [Malware forensics, persistence hunting i process hollowing](docs/11-threat-hunting/malware-forensics.md) |
+|12. Static Malware | [Static Malware Analysis — typy malware, hash i narzędzia](docs/12-static-malware/static-analysis.md), [Portable Executable (PE), DLL, importy i zasoby](docs/12-static-malware/pe-dll.md) |
+|13. Dynamic Malware | [Dynamic Malware Analysis — izolacja, Cuckoo, FLARE VM](docs/13-dynamic-malware/sandbox.md), [System Monitoring — Autoruns, Process Explorer, Procmon, Regshot](docs/13-dynamic-malware/monitoring.md) |
+|14. Network Forensics | [Network Forensics — tcpdump, Wireshark, proxy i metodologia](docs/14-network-forensics/pcap-proxy.md), [Zeek Network Security Monitor — instalacja, logi i DNS tunneling](docs/14-network-forensics/zeek.md) |
+|15. Malware Defense | [APT, persistence, anti-forensics i reverse engineering](docs/15-malware-defense/apt-anti-forensics.md) |
 
 ## [Laboratories](docs/labs/index.md)
 
