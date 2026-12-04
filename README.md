@@ -11,15 +11,15 @@ Wiedza techniczna do Digital Forensics, Incident Response, Threat Hunting i malw
 
 |---|---|
 | Area | Technologies |
-|1. [Introduction](docs/01-introduction) |
-- [Digital Forensics, Incident Response i Threat Hunting](docs/01-introduction/dfir-process.md)
-- [Narzędzia i środowiska forensic](docs/01-introduction/toolsets-environments.md) |
-|2. Ir Preparation|
+|1. [Introduction](docs/01-introduction) |- [Digital Forensics, Incident Response i Threat Hunting](docs/01-introduction/dfir-process.md) - [Narzędzia i środowiska forensic](docs/01-introduction/toolsets-environments.md) |
+|2. Ir Preparation |
 - [Assets, CIA, SOC i zarządzanie ryzykiem](docs/02-ir-preparation/assets-soc-cia.md)
 - [Incident Response Plan, DRP, GRC i jump kit](docs/02-ir-preparation/plans-grc.md)|
-3. Ir Implementation
+|3. Ir Implementation |
 - [Triage, scoping, containment i eradication](docs/03-ir-implementation/triage-containment.md)
-- [Chain of Custody i dokumentacja dowodów](docs/03-ir-implementation/chain-of-custody.md)
+- [Chain of Custody i dokumentacja dowodów](docs/03-ir-implementation/chain-of-custody.md) |
+
+  
 4. Data Acquisition
 - [Pozyskiwanie dysków, formaty i integralność](docs/04-data-acquisition/disk-imaging.md)
 - [Pozyskiwanie pamięci RAM i maszyn wirtualnych](docs/04-data-acquisition/memory-capture.md)
