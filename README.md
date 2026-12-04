@@ -8,7 +8,7 @@ Baza wiedzy technicznej do Digital Forensics, Incident Response, Threat Hunting 
 
 ## Knowledge Base 
 
-1. Introduction
+### 1. Introduction
 
 - [Digital Forensics, Incident Response i Threat Hunting](docs/01-introduction/dfir-process.md)
 - [Narzędzia i środowiska forensic](docs/01-introduction/toolsets-environments.md)
@@ -20,7 +20,7 @@ Baza wiedzy technicznej do Digital Forensics, Incident Response, Threat Hunting 
 - [DFIR-01-L4 — DFIR Methodology Quiz](dfir-01-l4.md)
 
 
-2. Ir Preparation
+### 2. Ir Preparation
 
 - [Assets, CIA, SOC i zarządzanie ryzykiem](docs/02-ir-preparation/assets-soc-cia.md)
 - [Incident Response Plan, DRP, GRC i jump kit](docs/02-ir-preparation/plans-grc.md)
