@@ -161,7 +161,7 @@ Baza wiedzy technicznej do Digital Forensics, Incident Response, Threat Hunting 
 
 ## Final Project
 
-[Investigation Project]docs/projects/final-project.md)
+[Investigation Project](docs/projects/final-project.md)
 
 
 ## References
